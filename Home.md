@@ -18,10 +18,10 @@ All actual information about routed described in swagger available here:
 
 ## Table of contents
 
-* [Authorization](null)
-* [Webhooks](null)
+* [Authorization](Authorization)
+* [Webhooks](Webhooks)
 
 ## Guides
 
-* [Card Order](null)
-* [Order Personal Card](null)
+* [Card Order](Card-Order-Guide)
+* [Order Personal Card](Personal-Card-Order-Guide)
