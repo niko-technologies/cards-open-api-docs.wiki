@@ -1,3 +1,13 @@
+## To start integration
+
+To start integration you should receive keys pair `PUBLIC_KEY` and `SECRET_KEY` from integraion manager.\
+Also you should provide an url that you will receice webhooks. It can be changed by integration manager.
+
+## Routes
+
+All actual information about routed described in swagger available here:
+[Cards Api Swagger](https://cards.stage.niko-tech.eu/api)
+
 ## Environments
 
 **Staging**
