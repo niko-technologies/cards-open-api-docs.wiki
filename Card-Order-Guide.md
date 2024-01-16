@@ -41,7 +41,7 @@ Required fields:
 }
 ```
 
-3. Receive the webhook ACCOUNT_CREATED. It won't be ready for use until then.
+3. Receive the webhook `ACCOUNT_CREATED`. It won't be ready for use until then.
 
 4. Order card
 
